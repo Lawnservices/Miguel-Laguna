@@ -27,7 +27,21 @@ document.getElementById("tel").addEventListener("input", function () {
     }
 });
 
- const message = document.getElementById('message');
+const message = document.getElementById('message').addEventListener("input", function() {
+    
+
+    if (this.value.length < 10) {
+        this.setCustomValidity("");
+    } 
+      else if (this.value.length > 100) {
+        this.setCustomValidity("");}
+    else {
+        this.setCustomValidity("");
+    }
+
+});
+
+
 const mensaje = document.getElementById('mensaje');
 
 document.querySelector("form").addEventListener("submit", function () {
