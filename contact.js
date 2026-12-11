@@ -75,17 +75,4 @@ document.querySelector('form').addEventListener('submit', () => {
 });
 
 
-
-
-
-// document.querySelector('button').addEventListener('submit', () => {
-//     setTimeout(() => {
-//         names.value = ' ';
-//     }, 4000);
-//     setTimeout(() => {
-//         tel.value = ' ';
-//     }, 4000);
-//     setTimeout(() => {
-//         message.value = ' ';
-//     }, 4000);
-// });
+ 
