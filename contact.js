@@ -9,9 +9,9 @@ if (one) {
 
 
 // VALIDAR NOMBRE
-const name = document.getElementById('name');
+const names = document.getElementById('name');
 
-name.addEventListener('input', function () {
+names.addEventListener('input', function () {
 
     this.value = this.value.replace(/[^\p{L}\s'-]/gu, '');
 
@@ -24,6 +24,7 @@ name.addEventListener('input', function () {
     else {
         this.setCustomValidity('');
     }
+    
 });
 
 
@@ -40,6 +41,7 @@ tel.addEventListener('input', function () {
     else {
         this.setCustomValidity('');
     }
+ 
 });
 
 
@@ -59,4 +61,31 @@ message.addEventListener('input', function () {
     else {
         this.setCustomValidity('');
     }
+    
 });
+
+document.querySelector('form').addEventListener('submit', () => {
+
+    setTimeout(() => {
+        names.value = '';
+        tel.value = '';
+        message.value = '';
+    }, 4000);
+
+});
+
+
+
+
+
+// document.querySelector('button').addEventListener('submit', () => {
+//     setTimeout(() => {
+//         names.value = ' ';
+//     }, 4000);
+//     setTimeout(() => {
+//         tel.value = ' ';
+//     }, 4000);
+//     setTimeout(() => {
+//         message.value = ' ';
+//     }, 4000);
+// });
